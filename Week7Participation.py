@@ -4,4 +4,7 @@ prompt += "\nEnter 'quit' to end the program. "
 message = ""
 while message != 'quit':
     message = input(prompt)
-    print(message)
+    if message != 'quit':
+        print(message) 
+    # If the user types quit, we repeat that back to the user.
+    # I don't want it to do it, so what would I need to do
